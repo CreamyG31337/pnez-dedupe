@@ -72,3 +72,7 @@ tests/           synthetic tests: uv run --with pytest python -m pytest
 ```
 
 Survey data files are intentionally not committed.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
